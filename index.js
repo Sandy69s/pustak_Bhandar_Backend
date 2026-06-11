@@ -108,7 +108,7 @@ app.post("/address", async(req, res) => {
     }
 })
 
-// API to delete Book by Id
+// API to delete address by Id
 
 async function deleteAddressById( addressId ){
     try{
@@ -136,8 +136,7 @@ app.delete("/address/:addressId", async(req, res) => {
 })
 
 
-// API Get all Books
-
+// API Get all Address
 
 
 async function getAllAddresses(){
